@@ -99,12 +99,9 @@
 ---
 
 # 📊 GitHub Stats:
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=marwan-hussein&custom_title=Modeer%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=marwan-hussein&custom_title=Modeer%20GitHub%20Status&show_icons=true&include_all_commits=true&theme=dark_github) <br>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=marwan-hussein&layout=compact&langs_count=6&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=marwan-hussein&layout=compact&langs_count=6&theme=dark_github)
 <p align="left">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Marwan-Hussein&show_icons=true&theme=dark&hide_border=true" height="210" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Marwan-Hussein&layout=compact&theme=dark&hide_border=true" height="210" />
-  &nbsp;&nbsp;
   <img align="right" height="180" src="https://i.pinimg.com/originals/41/7e/be/417ebee986aec41629278b1e04cfbfe9.gif"  />
 </p>
     
